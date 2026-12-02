@@ -1,16 +1,141 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Juan Deluquez — NetSuite Developer · Full-Stack · Cloud" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-<!--
-**JUANDELUQUEZ/JUANDELUQUEZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Español</b> · <a href="https://github.com/JUANDELUQUEZ/JUANDELUQUEZ/blob/main/README.en.md">English</a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/juan-deluquez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-juan--deluquez-0A66C2?style=flat-square"></a>
+  <img alt="Oracle NetSuite" src="https://img.shields.io/badge/Enfoque-Oracle_NetSuite-C74634?style=flat-square">
+  <img alt="Full-Stack" src="https://img.shields.io/badge/Full--Stack-JavaScript_·_Java_·_SQL-1F6FEB?style=flat-square">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hola, soy Juan 👋
+
+Desarrollo soluciones sobre **Oracle NetSuite** en **Disruptt**, partner de Oracle NetSuite, y construyo aplicaciones **full-stack** con JavaScript, Java y SQL. Me interesa el punto donde el software toca el negocio: automatizar procesos, ordenar datos y dejar sistemas que otros puedan entender y mantener.
+
+Aprendo rápido, trabajo bien en equipo y documento lo que hago para que el siguiente desarrollador no tenga que adivinar.
+
+```javascript
+/**
+ * @NApiVersion 2.1
+ * @NModuleScope Public
+ */
+define([], () => {
+  const juan = {
+    rol: 'Desarrollador NetSuite @ Disruptt',
+    base: 'Guadalajara, MX',
+    stack: ['SuiteScript 2.1', 'SuiteCloud SDF', 'JavaScript', 'Java', 'SQL', 'AWS'],
+    enfoque: ['Automatización de procesos', 'APIs REST', 'Arquitectura en la nube'],
+    aprendiendo: ['Arquitectura de SuiteApps', 'CI/CD', 'Ciberseguridad'],
+    idiomas: ['Español', 'English'],
+  };
+  return juan;
+});
+```
+
+## 🧩 En qué estoy trabajando
+
+- Desarrollo y mantenimiento de **productos propios sobre NetSuite**, empaquetados y distribuidos como *bundles*.
+- Automatización con **SuiteScript 2.1**: *Client Scripts*, *User Event Scripts* y *Suitelets*.
+- Despliegue y versionado de personalizaciones con **SuiteCloud Development Framework (SDF)**.
+- Orden y trazabilidad: documentación de scripts y búsquedas guardadas para mantener las cuentas claras y auditables.
+
+## 🛠️ Stack
+
+<p>
+  <img alt="Oracle NetSuite" src="https://img.shields.io/badge/Oracle_NetSuite-C74634?style=for-the-badge">
+  <img alt="SuiteScript 2.1" src="https://img.shields.io/badge/SuiteScript-2.1-1F6FEB?style=for-the-badge">
+  <img alt="SuiteCloud SDF" src="https://img.shields.io/badge/SuiteCloud-SDF-1F6FEB?style=for-the-badge">
+  <img alt="Bundles" src="https://img.shields.io/badge/SuiteBundler-Bundles-1F6FEB?style=for-the-badge">
+  <img alt="Saved Searches" src="https://img.shields.io/badge/Saved-Searches-1F6FEB?style=for-the-badge">
+</p>
+
+<p>
+  <img alt="JavaScript, Java, Kotlin, Python, HTML, CSS, Node.js, Express, React, Vite, MongoDB, Docker, AWS, GitHub Actions, Vercel, Git, Postman, VS Code, Android Studio, Jest" src="https://skillicons.dev/icons?i=js,java,kotlin,python,html,css,nodejs,express,react,vite,mongodb,docker,aws,githubactions,vercel,git,postman,vscode,androidstudio,jest&perline=10">
+</p>
+
+## 🚀 Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JUANDELUQUEZ-academy/Desarrollo-de-aplicaciones-moviles">📦 RutaPaquete</a></h3>
+      App Android para registrar paquetes, asignarlos a clientes y rastrearlos con un código. Inicio de sesión por roles y datos persistentes en el dispositivo.
+      <br><br>
+      <code>Kotlin</code> <code>Android</code> <code>Room</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JUANDELUQUEZ-academy/Act-4">🔐 API de Gestión de Productos</a></h3>
+      API REST con autenticación JWT, CRUD protegido, pruebas automatizadas y despliegue continuo. Incluye un <a href="https://github.com/JUANDELUQUEZ-academy/gestion-productos-client">cliente en React</a>.
+      <br><br>
+      <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Jest</code> <code>GitHub Actions</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JUANDELUQUEZ/VivaMap">🗺️ VivaMap</a></h3>
+      Prototipo de mapa interactivo para orientarse dentro de un aeropuerto: rutas de origen a destino y tiempos simulados de espera y caminata. Creado para un <i>Innovation Meet-Up</i>.
+      <br><br>
+      <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JUANDELUQUEZ-work/my-first-project-bootcamp">⚙️ NetSuite Bootcamp</a></h3>
+      Ejercicios progresivos de personalización en NetSuite: Client Scripts, User Events, búsquedas y Suitelets, desplegados con SDF.
+      <br><br>
+      <code>SuiteScript 2.x</code> <code>SDF</code> <code>NetSuite</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>Más proyectos</b></summary>
+  <br>
+
+- **[LightPress](https://github.com/JUANDELUQUEZ-academy/Game-Project-LightPress)**: videojuego web de reflejos y memoria con tablero tipo panal, organizado como monorepo cliente/servidor.
+- **[API REST de Tareas](https://github.com/JUANDELUQUEZ-academy/act-3-fs-repo)**: CRUD de tareas con Node.js, Express y autenticación JWT.
+- **[Gestor de tareas en Vanilla JS](https://github.com/JUANDELUQUEZ-academy/fullstack-actividad-2-html-js)**: ES6+, programación orientada a objetos y persistencia en el navegador.
+- **[Pipeline DevOps en AWS](https://github.com/JUANDELUQUEZ-academy/mi-repositorio-devops)**: aplicación en contenedores con Docker y especificaciones para AWS CodeBuild y CodeDeploy.
+- **[Automatización en AWS](https://github.com/JUANDELUQUEZ-academy/Actividad-2-DevOps)**: scripts en Python y Bash para gestionar instancias EC2 y respaldos en S3.
+
+</details>
+
+## 💼 Trayectoria y formación
+
+**Desarrollador NetSuite · Disruptt** — *actualidad*<br>
+Partner de Oracle NetSuite. Personalización, automatización y mantenimiento de productos sobre NetSuite.
+
+**Desarrollador de Software · Fundación Patitas de Ayuda** — *ago 2025 – mar 2026*<br>
+Desarrollo del sitio web oficial para centralizar la gestión de rescates y digitalización de bases de datos con formularios interactivos.
+
+**Formación continua**
+- AWS Academy · Cloud Foundations
+- IBM SkillsBuild · Web Development Fundamentals
+- Oracle Next Education (ONE) + Alura · [Especialización Back-End: Java y Spring](https://github.com/JUANDELUQUEZ/ONE-TECH-FOUNDATION---Especializaci-n-Back-End)
+- Oracle Academy · [Database Foundations](https://github.com/JUANDELUQUEZ/oracle-academy-data-base)
+
+## 🗂️ Cómo está organizado mi GitHub
+
+| Espacio | Qué encontrarás |
+|---|---|
+| 💼 [**JUANDELUQUEZ-work**](https://github.com/JUANDELUQUEZ-work) | NetSuite y proyectos profesionales |
+| 🎓 [**JUANDELUQUEZ-academy**](https://github.com/JUANDELUQUEZ-academy) | Proyectos académicos: móvil, full-stack, DevOps e ingeniería de software |
+| 👤 **Esta cuenta** | Proyectos personales, cursos y experimentos como este perfil |
+
+## 📈 Actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JUANDELUQUEZ/JUANDELUQUEZ/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JUANDELUQUEZ/JUANDELUQUEZ/output/github-snake.svg">
+  <img alt="Animación de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/JUANDELUQUEZ/JUANDELUQUEZ/output/github-snake.svg" width="100%">
+</picture>
+
+## 🤝 Contacto
+
+¿Trabajas con NetSuite o tienes un proyecto en mente? Escríbeme por [LinkedIn](https://www.linkedin.com/in/juan-deluquez/).
+
+<p align="center"><sub>Banner SVG hecho a mano · La animación de contribuciones se actualiza sola cada día con GitHub Actions</sub></p>
