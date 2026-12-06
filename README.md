@@ -125,8 +125,11 @@ Desarrollo del sitio web oficial para centralizar la gestión de rescates y digi
 **Formación continua**
 - AWS Academy · Cloud Foundations
 - IBM SkillsBuild · Web Development Fundamentals
-- Oracle Next Education (ONE) + Alura · [Especialización Back-End: Java y Spring](https://github.com/JUANDELUQUEZ/ONE-TECH-FOUNDATION---Especializaci-n-Back-End)
-- Oracle Academy · [Database Foundations](https://github.com/JUANDELUQUEZ/oracle-academy-data-base)
+- Oracle Next Education (ONE) + Alura · Especialización Back-End: Java y Spring
+- Oracle Academy · Database Foundations
+
+Todas mis formaciones y certificaciones están en mi perfil de Alura Latam:<br>
+<a href="https://app.aluracursos.com/user/juandeluquez1123"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/alura-dark.svg"><img alt="Perfil de Alura Latam: cursos y certificaciones" src="./assets/chips/alura-light.svg" height="36"></picture></a>
 
 ## 🗂️ Cómo está organizado mi GitHub
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="36" viewBox="0 0 234 36" role="img" aria-label="Alura Latam profile: courses and certificates">
+  <title>Alura Latam profile: courses and certificates</title>
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity=".9"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".9"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .m{font:600 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6EDF3}
+    .c{font:700 13px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;fill:#7D8590}
+  </style>
+  <rect x=".75" y=".75" width="232.5" height="34.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="10" y="33.75" width="64" height="1.5" rx=".75" fill="url(#edge)"/>
+  <g transform="translate(12 8)"><path d="M10 4L1.5 8 10 12l8.5-4z" fill="none" stroke="url(#acc)" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 9.8v3.7c1.5 1.6 3.2 2.3 5 2.3s3.5-.7 5-2.3V9.8M18.5 8v5" fill="none" stroke="url(#acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="40" y="23" class="m" textLength="80.9" lengthAdjust="spacing">Alura Latam</text><text x="126.9" y="22.5" class="c" textLength="93.6" lengthAdjust="spacing">certificates</text>
+</svg>
