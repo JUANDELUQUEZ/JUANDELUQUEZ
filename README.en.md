@@ -131,14 +131,6 @@ Built the organization's official website to centralize rescue management and di
 All my courses and certificates are on my Alura Latam profile:<br>
 <a href="https://app.aluracursos.com/user/juandeluquez1123"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/alura-en-dark.svg"><img alt="Alura Latam profile: courses and certificates" src="./assets/chips/alura-en-light.svg" height="36"></picture></a>
 
-## 🗂️ How my GitHub is organized
-
-| Space | What you'll find |
-|---|---|
-| 💼 [**JUANDELUQUEZ-work**](https://github.com/JUANDELUQUEZ-work) | NetSuite and professional projects |
-| 🎓 [**JUANDELUQUEZ-academy**](https://github.com/JUANDELUQUEZ-academy) | Academic projects: mobile, full-stack, DevOps and software engineering |
-| 👤 **This account** | Personal projects, courses and experiments like this profile |
-
 ## 📈 Activity
 
 <picture>

@@ -131,14 +131,6 @@ Desarrollo del sitio web oficial para centralizar la gestión de rescates y digi
 Todas mis formaciones y certificaciones están en mi perfil de Alura Latam:<br>
 <a href="https://app.aluracursos.com/user/juandeluquez1123"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/alura-dark.svg"><img alt="Perfil de Alura Latam: cursos y certificaciones" src="./assets/chips/alura-light.svg" height="36"></picture></a>
 
-## 🗂️ Cómo está organizado mi GitHub
-
-| Espacio | Qué encontrarás |
-|---|---|
-| 💼 [**JUANDELUQUEZ-work**](https://github.com/JUANDELUQUEZ-work) | NetSuite y proyectos profesionales |
-| 🎓 [**JUANDELUQUEZ-academy**](https://github.com/JUANDELUQUEZ-academy) | Proyectos académicos: móvil, full-stack, DevOps e ingeniería de software |
-| 👤 **Esta cuenta** | Proyectos personales, cursos y experimentos como este perfil |
-
 ## 📈 Actividad
 
 <picture>
