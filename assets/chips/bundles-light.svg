@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="36" viewBox="0 0 202 36" role="img" aria-label="SuiteBundler: Bundles">
+  <title>SuiteBundler: Bundles</title>
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0969DA"/><stop offset="1" stop-color="#8250DF"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0969DA" stop-opacity=".9"/><stop offset=".5" stop-color="#8250DF" stop-opacity=".9"/><stop offset="1" stop-color="#8250DF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .m{font:600 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#1F2328}
+    .c{font:700 13px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;fill:#59636E}
+  </style>
+  <rect x=".75" y=".75" width="200.5" height="34.5" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="10" y="33.75" width="64" height="1.5" rx=".75" fill="url(#edge)"/>
+  <g transform="translate(12 8)"><path d="M10 2.5l7 3.8v7.4l-7 3.8-7-3.8V6.3z M3 6.3l7 3.8 7-3.8 M10 10.1v7.4" fill="none" stroke="url(#acc)" stroke-width="1.8" stroke-linejoin="round"/></g>
+  <text x="40" y="23" class="m" textLength="87.1" lengthAdjust="spacing">SuiteBundler</text><text x="133.1" y="22.5" class="c" textLength="54.6" lengthAdjust="spacing">Bundles</text>
+</svg>

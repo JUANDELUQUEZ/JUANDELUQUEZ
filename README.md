@@ -39,12 +39,12 @@ FIN SECCIÓN OCULTA -->
 
 ## 🛠️ Stack
 
-<p>
-  <img alt="Oracle NetSuite" src="https://img.shields.io/badge/Oracle_NetSuite-C74634?style=for-the-badge">
-  <img alt="SuiteScript 2.1" src="https://img.shields.io/badge/SuiteScript-2.1-1F6FEB?style=for-the-badge">
-  <img alt="SuiteCloud SDF" src="https://img.shields.io/badge/SuiteCloud-SDF-1F6FEB?style=for-the-badge">
-  <img alt="Bundles" src="https://img.shields.io/badge/SuiteBundler-Bundles-1F6FEB?style=for-the-badge">
-  <img alt="Saved Searches" src="https://img.shields.io/badge/Saved-Searches-1F6FEB?style=for-the-badge">
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/netsuite-dark.svg"><img alt="Oracle NetSuite" src="./assets/chips/netsuite-light.svg" height="36"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/suitescript-dark.svg"><img alt="SuiteScript 2.1" src="./assets/chips/suitescript-light.svg" height="36"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/sdf-dark.svg"><img alt="SuiteCloud SDF" src="./assets/chips/sdf-light.svg" height="36"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/bundles-dark.svg"><img alt="SuiteBundler: Bundles" src="./assets/chips/bundles-light.svg" height="36"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/savedsearches-dark.svg"><img alt="Saved Searches" src="./assets/chips/savedsearches-light.svg" height="36"></picture>
 </p>
 
 <p>
