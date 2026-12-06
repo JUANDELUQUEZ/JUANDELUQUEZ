@@ -16,27 +16,15 @@
 
 ### Hi, I'm Juan 👋
 
-I build solutions on **Oracle NetSuite** at **Disruptt**, an Oracle NetSuite partner, and I develop **full-stack** applications with JavaScript, Java and SQL. I care about the point where software meets the business: automating processes, keeping data in order and leaving systems that others can understand and maintain.
+I'm a developer at **Disruptt**, an Oracle NetSuite partner. Day to day I build and maintain in-house products on **NetSuite**: I write SuiteScript, automate processes that used to be done by hand and make sure every customization is versioned and documented.
 
-I learn fast, work well in teams and document my work so the next developer doesn't have to guess.
+Outside the ERP I build **full-stack** applications with JavaScript, Java and SQL, and deploy them to the cloud. I like to understand how the business works first and write the code second, so the solution fixes the real problem and not just the ticket.
 
-```javascript
-/**
- * @NApiVersion 2.1
- * @NModuleScope Public
- */
-define([], () => {
-  const juan = {
-    role: 'NetSuite Developer @ Disruptt',
-    basedIn: 'Guadalajara, MX',
-    stack: ['SuiteScript 2.1', 'SuiteCloud SDF', 'JavaScript', 'Java', 'SQL', 'AWS'],
-    focus: ['Process automation', 'REST APIs', 'Cloud architecture'],
-    learning: ['SuiteApp architecture', 'CI/CD', 'Cybersecurity'],
-    languages: ['Spanish', 'English'],
-  };
-  return juan;
-});
-```
+- 📍 Guadalajara, Mexico
+- ⚙️ **On NetSuite:** SuiteScript 2.1, SuiteCloud SDF, bundles and saved searches
+- 🌐 **Beyond NetSuite:** Node.js, React, Java with Spring and AWS
+- 📚 **Learning:** SuiteApp architecture, CI/CD and cybersecurity
+- 💬 Spanish and English
 
 ## 🧩 What I'm working on
 
