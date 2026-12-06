@@ -88,11 +88,17 @@ END HIDDEN SECTION -->
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/JUANDELUQUEZ/VivaMap">🗺️ VivaMap</a></h3>
       Interactive map prototype for finding your way inside an airport: origin-to-destination routes with simulated waiting and walking times. Built for an <i>Innovation Meet-Up</i>.
       <br><br>
       <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JUANDELUQUEZ-academy/mi-repositorio-devops">☁️ DevOps pipeline on AWS</a></h3>
+      Containerized app with Docker plus build and deployment specs for AWS CodeBuild and CodeDeploy.
+      <br><br>
+      <code>Docker</code> <code>AWS</code> <code>CodeBuild</code> <code>CodeDeploy</code>
     </td>
   </tr>
 </table>
@@ -104,7 +110,6 @@ END HIDDEN SECTION -->
 - **[LightPress](https://github.com/JUANDELUQUEZ-academy/Game-Project-LightPress)**: reflex-and-memory web game on a honeycomb board, organized as a client/server monorepo.
 - **[Tasks REST API](https://github.com/JUANDELUQUEZ-academy/act-3-fs-repo)**: task CRUD with Node.js, Express and JWT authentication.
 - **[Vanilla JS task manager](https://github.com/JUANDELUQUEZ-academy/fullstack-actividad-2-html-js)**: ES6+, object-oriented programming and in-browser persistence.
-- **[DevOps pipeline on AWS](https://github.com/JUANDELUQUEZ-academy/mi-repositorio-devops)**: containerized app with Docker plus AWS CodeBuild and CodeDeploy specs.
 - **[AWS automation](https://github.com/JUANDELUQUEZ-academy/Actividad-2-DevOps)**: Python and Bash scripts to manage EC2 instances and S3 backups.
 
 </details>
