@@ -47,8 +47,27 @@ END HIDDEN SECTION -->
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/savedsearches-dark.svg"><img alt="Saved Searches" src="./assets/chips/savedsearches-light.svg" height="36"></picture>
 </p>
 
-<p>
-  <img alt="JavaScript, Java, Kotlin, Python, HTML, CSS, Node.js, Express, React, Vite, MongoDB, Docker, AWS, GitHub Actions, Vercel, Git, Postman, VS Code, Android Studio, Jest" src="https://skillicons.dev/icons?i=js,java,kotlin,python,html,css,nodejs,express,react,vite,mongodb,docker,aws,githubactions,vercel,git,postman,vscode,androidstudio,jest&perline=10">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" title="Kotlin" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" title="Vercel" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=jest" alt="Jest" title="Jest" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="48" height="48">
+  <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" width="48" height="48">
 </p>
 
 ## 🚀 Featured projects
