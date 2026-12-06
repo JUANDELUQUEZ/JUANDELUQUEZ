@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juan-deluquez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-juan--deluquez-0A66C2?style=flat-square"></a>
-  <img alt="Oracle NetSuite" src="https://img.shields.io/badge/Enfoque-Oracle_NetSuite-C74634?style=flat-square">
-  <img alt="Full-Stack" src="https://img.shields.io/badge/Full--Stack-JavaScript_·_Java_·_SQL-1F6FEB?style=flat-square">
+  <a href="https://www.linkedin.com/in/juan-deluquez/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/linkedin-dark.svg"><img alt="LinkedIn: juan-deluquez" src="./assets/chips/linkedin-light.svg" height="36"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/netsuite-dark.svg"><img alt="Oracle NetSuite" src="./assets/chips/netsuite-light.svg" height="36"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chips/fullstack-dark.svg"><img alt="JavaScript · Java · SQL" src="./assets/chips/fullstack-light.svg" height="36"></picture>
 </p>
 
 ### Hola, soy Juan 👋
