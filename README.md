@@ -26,12 +26,16 @@ Fuera del ERP desarrollo aplicaciones **full-stack** con JavaScript, Java y SQL,
 - 📚 **Aprendiendo:** arquitectura de SuiteApps, CI/CD y ciberseguridad
 - 💬 Español e inglés
 
+<!-- SECCIÓN OCULTA · Para mostrarla en el perfil, borra esta línea de apertura y la línea de cierre "FIN SECCIÓN OCULTA".
+
 ## 🧩 En qué estoy trabajando
 
 - Desarrollo y mantenimiento de **productos propios sobre NetSuite**, empaquetados y distribuidos como *bundles*.
 - Automatización con **SuiteScript 2.1**: *Client Scripts*, *User Event Scripts* y *Suitelets*.
 - Despliegue y versionado de personalizaciones con **SuiteCloud Development Framework (SDF)**.
 - Orden y trazabilidad: documentación de scripts y búsquedas guardadas para mantener las cuentas claras y auditables.
+
+FIN SECCIÓN OCULTA -->
 
 ## 🛠️ Stack
 
