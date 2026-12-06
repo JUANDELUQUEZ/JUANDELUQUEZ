@@ -75,10 +75,10 @@ END HIDDEN SECTION -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/JUANDELUQUEZ-academy/Desarrollo-de-aplicaciones-moviles">📦 RutaPaquete</a></h3>
-      Android app to register packages, assign them to customers and track them with a code. Role-based sign-in and on-device data persistence.
+      <h3><a href="https://github.com/JUANDELUQUEZ-work/my-first-project-bootcamp">⚙️ NetSuite Bootcamp</a></h3>
+      Progressive NetSuite customization exercises: Client Scripts, User Events, searches and Suitelets, deployed with SDF.
       <br><br>
-      <code>Kotlin</code> <code>Android</code> <code>Room</code>
+      <code>SuiteScript 2.x</code> <code>SDF</code> <code>NetSuite</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/JUANDELUQUEZ-academy/Act-4">🔐 Product Management API</a></h3>
@@ -88,17 +88,11 @@ END HIDDEN SECTION -->
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/JUANDELUQUEZ/VivaMap">🗺️ VivaMap</a></h3>
       Interactive map prototype for finding your way inside an airport: origin-to-destination routes with simulated waiting and walking times. Built for an <i>Innovation Meet-Up</i>.
       <br><br>
       <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JUANDELUQUEZ-work/my-first-project-bootcamp">⚙️ NetSuite Bootcamp</a></h3>
-      Progressive NetSuite customization exercises: Client Scripts, User Events, searches and Suitelets, deployed with SDF.
-      <br><br>
-      <code>SuiteScript 2.x</code> <code>SDF</code> <code>NetSuite</code>
     </td>
   </tr>
 </table>

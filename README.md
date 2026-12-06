@@ -75,10 +75,10 @@ FIN SECCIÓN OCULTA -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/JUANDELUQUEZ-academy/Desarrollo-de-aplicaciones-moviles">📦 RutaPaquete</a></h3>
-      App Android para registrar paquetes, asignarlos a clientes y rastrearlos con un código. Inicio de sesión por roles y datos persistentes en el dispositivo.
+      <h3><a href="https://github.com/JUANDELUQUEZ-work/my-first-project-bootcamp">⚙️ NetSuite Bootcamp</a></h3>
+      Ejercicios progresivos de personalización en NetSuite: Client Scripts, User Events, búsquedas y Suitelets, desplegados con SDF.
       <br><br>
-      <code>Kotlin</code> <code>Android</code> <code>Room</code>
+      <code>SuiteScript 2.x</code> <code>SDF</code> <code>NetSuite</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/JUANDELUQUEZ-academy/Act-4">🔐 API de Gestión de Productos</a></h3>
@@ -88,17 +88,11 @@ FIN SECCIÓN OCULTA -->
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/JUANDELUQUEZ/VivaMap">🗺️ VivaMap</a></h3>
       Prototipo de mapa interactivo para orientarse dentro de un aeropuerto: rutas de origen a destino y tiempos simulados de espera y caminata. Creado para un <i>Innovation Meet-Up</i>.
       <br><br>
       <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/JUANDELUQUEZ-work/my-first-project-bootcamp">⚙️ NetSuite Bootcamp</a></h3>
-      Ejercicios progresivos de personalización en NetSuite: Client Scripts, User Events, búsquedas y Suitelets, desplegados con SDF.
-      <br><br>
-      <code>SuiteScript 2.x</code> <code>SDF</code> <code>NetSuite</code>
     </td>
   </tr>
 </table>
